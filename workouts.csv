@@ -1,0 +1,51 @@
+Date,Location,Muscle_Group,Exercise,Sets,Reps,Weight_kg
+2023-10-01,Street,Back,Pull-ups,4,10,0
+2023-10-01,Street,Arms,Dips,4,15,0
+2023-10-01,Street,Core,Hanging Leg Raises,3,12,0
+2023-10-03,Gym,Chest,Bench Press,4,8,65
+2023-10-03,Gym,Chest,Incline Dumbbell Press,4,10,22
+2023-10-03,Gym,Arms,Triceps Extension,3,12,15
+2023-10-05,Home,Legs,Bodyweight Squats,5,20,0
+2023-10-05,Home,Legs,Lunges,4,15,0
+2023-10-05,Home,Core,Plank (seconds),3,60,0
+2023-10-08,Street,Back,Muscle-ups,3,5,0
+2023-10-08,Street,Back,Pull-ups,4,10,0
+2023-10-08,Street,Arms,Chin-ups,3,8,0
+2023-10-10,Gym,Shoulders,Overhead Press,4,10,40
+2023-10-10,Gym,Shoulders,Lateral Raises,4,15,10
+2023-10-10,Gym,Chest,Pec Deck,3,12,35
+2023-10-12,Gym,Legs,Barbell Squats,4,8,80
+2023-10-12,Gym,Legs,Leg Press,3,10,120
+2023-10-12,Gym,Legs,Calf Raises,4,15,40
+2023-10-14,Street,Arms,Dips,5,20,0
+2023-10-14,Street,Chest,Push-ups,4,25,0
+2023-10-14,Street,Core,L-sit (seconds),3,15,0
+2023-10-16,Gym,Back,Deadlift,4,6,100
+2023-10-16,Gym,Back,Lat Pulldown,4,10,50
+2023-10-16,Gym,Arms,Bicep Curls,3,12,15
+2023-10-18,Gym,Chest,Bench Press,4,8,70
+2023-10-18,Gym,Chest,Cable Crossovers,3,15,20
+2023-10-18,Gym,Shoulders,Front Raises,3,12,12
+2023-10-20,Home,Core,Crunches,4,25,0
+2023-10-20,Home,Core,Russian Twists,3,20,0
+2023-10-20,Home,Core,Plank (seconds),3,90,0
+2023-10-21,Street,Back,Pull-ups,5,10,0
+2023-10-21,Street,Arms,Dips,4,15,0
+2023-10-23,Gym,Legs,Barbell Squats,4,8,85
+2023-10-23,Gym,Legs,Leg Extensions,3,12,45
+2023-10-23,Gym,Legs,Leg Curls,3,12,40
+2023-10-25,Street,Back,Muscle-ups,4,4,0
+2023-10-25,Street,Back,Front Lever Attempts,3,5,0
+2023-10-25,Street,Core,Hanging Leg Raises,4,15,0
+2023-10-27,Gym,Shoulders,Overhead Press,4,8,45
+2023-10-27,Gym,Shoulders,Lateral Raises,4,12,12
+2023-10-27,Gym,Arms,Triceps Pushdown,3,15,25
+2023-10-28,Home,Chest,Push-ups,5,30,0
+2023-10-28,Home,Arms,Diamond Push-ups,4,15,0
+2023-10-30,Gym,Back,Barbell Rows,4,8,60
+2023-10-30,Gym,Back,Face Pulls,3,15,20
+2023-10-30,Gym,Arms,Hammer Curls,3,12,16
+2023-11-01,Gym,Chest,Bench Press,5,5,75
+2023-11-01,Gym,Chest,Incline Dumbbell Press,4,10,24
+2023-11-02,Street,Back,Pull-ups,4,12,0
+2023-11-02,Street,Arms,Dips,4,20,0
